@@ -399,3 +399,11 @@ footer { max-width: 1280px; margin: 0 auto; padding: 22px 28px 32px; display: fl
 .tm-ramp-box { background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
 .tip a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .tip a:hover { text-decoration: underline; }
+.note-now { margin-top: 12px; padding: 8px 12px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); font-size: 11px; font-weight: 650; color: var(--accent); font-family: ui-monospace, monospace; }
+.note-timeline { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.note-pill { border-radius: 9px; padding: 5px 9px; font-size: 11px; display: inline-flex; align-items: center; gap: 5px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); font-family: ui-monospace, monospace; }
+.note-pill small { font-size: 9px; color: var(--muted); font-weight: 700; }
+.note-pill.is-bend { border-color: rgba(56,189,248,.45); color: var(--blue); }
+.note-pill.is-slide { border-color: var(--root-border); color: var(--root); }
+.note-pill.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 3px 10px rgba(10,132,255,.35); }
+.note-pill.active small { color: rgba(255,255,255,.85); }

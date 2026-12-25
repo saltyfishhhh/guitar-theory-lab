@@ -300,19 +300,18 @@ export const TEACHER_LICKS = [
     title: '老师示范 1 · b5 蓝调音迂回下行句',
     badge: '把位 4 · 蓝调音迂回',
     fmin: 8, fmax: 13, viewMin: 8, viewMax: 13,
-    stepsHtml: '① 2弦11品(4) → <b class="b">12品(b5)</b> → 13品(5) → <b class="b">12品</b> → 11品 → <b class="b">12品</b> → 11品 绕蓝调音迂回 → ② 2弦9品(b3) → <b class="r">3弦10品(红点1)</b> → 3弦8品(b7) → 4弦10品(5) → ③ 3弦8品 <b>滑进</b> <b class="r">3弦10品(红点1)</b> 揉弦收尾',
+    stepsHtml: '2弦11品(4) → <b class="b">12品(b5)</b> → 13品(5) → <b class="b">12品</b> → 11品 → <b class="b">12品</b> → 11品 绕蓝调音迂回 → 2弦9品(b3) → <b class="r">3弦10品(红点1)</b> → 3弦8品(b7) → 4弦10品(5) → 3弦8品 <b>滑进</b> <b class="r">3弦10品(红点1)</b>',
     dots: [
-      { s: 2, f: 11, label: '4', step: '1' },
-      { s: 2, f: 12, label: 'b5', role: 'blue', step: '2' },
-      { s: 2, f: 13, label: '5', step: '3' },
-      { s: 2, f: 9, label: 'b3', step: '4' },
-      { s: 3, f: 10, label: '1', role: 'root', halo: true, step: '5·8' },
-      { s: 3, f: 8, label: 'b7', step: '6' },
-      { s: 4, f: 10, label: '5', step: '7' }
+      { s: 2, f: 11, label: '4' },
+      { s: 2, f: 12, label: 'b5', role: 'blue' },
+      { s: 2, f: 13, label: '5' },
+      { s: 2, f: 9, label: 'b3' },
+      { s: 3, f: 10, label: '1', role: 'root', halo: true },
+      { s: 3, f: 8, label: 'b7' },
+      { s: 4, f: 10, label: '5' }
     ],
     arrows: [
       { from: [2, 11], to: [2, 13], dy: -22, ly: -5, label: '绕b5迂回', color: '#0284C7' },
-      { from: [2, 9], to: [3, 10], dy: 12, dashed: true, color: '#1D56B8' },
       { from: [3, 8], to: [3, 10], dy: 22, ly: 12, label: '滑回红点', color: '#D94136' }
     ],
     tab: '2弦(B): -- 11 - 12 - 13 - 12 - 11 - 12 - 11 - 9 ------------\n3弦(G): ----------------------------------------- 10 - 8 --- 8/10~\n4弦(D): ------------------------------------------------ 10 -------  ← 滑回红点 1 (F)',
@@ -320,8 +319,7 @@ export const TEACHER_LICKS = [
       [2, 11, 0.00], [2, 12, 0.42], [2, 13, 0.84], [2, 12, 1.26],
       [2, 11, 1.68], [2, 12, 2.10], [2, 11, 2.52], [2, 9, 2.94],
       [3, 10, 3.36], [3, 8, 3.78], [4, 10, 4.20],
-      [3, 8, 4.62, { slideToFret: 10, slideDuration: 0.16, duration: 0.25 }],
-      [3, 10, 4.80, { duration: 1.4 }]
+      [3, 8, 4.62, { slideToFret: 10, slideDuration: 0.16, duration: 1.4 }]
     ]
   },
   {
@@ -329,16 +327,15 @@ export const TEACHER_LICKS = [
     title: '老师示范 2 · 滑进红点 + 2 弦全音推放',
     badge: '把位 4 · 招牌推弦句',
     fmin: 8, fmax: 12, viewMin: 8, viewMax: 13,
-    stepsHtml: '① 3弦9品 <b>装饰滑进</b> <b class="r">3弦10品(红点1)</b> → ② 2弦9品(b3) → ③ 2弦11品(4) → ④ <b>2弦11品全音推弦(11b13)</b> 再拨放弦回 11品 → ⑤ 2弦9品(b3) → 稳落 <b class="r">⑥ 3弦10品(红点1)</b>',
+    stepsHtml: '3弦9品 <b>装饰滑进</b> <b class="r">3弦10品(红点1)</b> → 2弦9品(b3) → 2弦11品(4) → <b>2弦11品全音推弦(11b13)</b> 再拨放弦回 11品 → 2弦9品(b3) → 稳落 <b class="r">3弦10品(红点1)</b>',
     dots: [
-      { s: 3, f: 9, label: '7/', dim: true, step: '1' },
-      { s: 3, f: 10, label: '1', role: 'root', halo: true, step: '1·6' },
-      { s: 2, f: 9, label: 'b3', step: '2·5' },
-      { s: 2, f: 11, label: '4↗', step: '3·4' }
+      { s: 3, f: 9, label: '9/' },
+      { s: 3, f: 10, label: '1', role: 'root', halo: true },
+      { s: 2, f: 9, label: 'b3' },
+      { s: 2, f: 11, label: '4↗', role: 'blue' }
     ],
     arrows: [
       { from: [3, 9], to: [3, 10], dy: 22, ly: 12, label: '滑进红点', color: '#D94136' },
-      { from: [3, 10], to: [2, 9], dy: -10, dashed: true, color: '#1D56B8' },
       { from: [2, 9], to: [2, 11], dy: -22, ly: -5, label: '全音推放', color: '#0284C7' }
     ],
     tab: '2弦(B): -------- 9 -- 11 -- 11b13 - (13)r11 -- 9 -------\n3弦(G): -- 9/10 ---------------------------------- 10~ --  ← 滑进红点，推放后回红点 1 (F)',
@@ -357,21 +354,20 @@ export const TEACHER_LICKS = [
     title: '老师示范 3 · 滑进红点 + 13 品下楼梯大环线',
     badge: '把位 4 · 8–13 品长句',
     fmin: 8, fmax: 13, viewMin: 8, viewMax: 13,
-    stepsHtml: '① 3弦9/10品(<b class="r">红点1</b>) → 2弦9品(b3) → 11品(4) → 冲上 <b>2弦13品(5)</b> → ② 顺着 13品 → <b class="b">12品(b5)</b> → 11品(4) → 9品(b3) 半音下楼梯 → ③ <b class="r">3弦10品(1)</b> → 3弦8品(b7) → 4弦10品(5) → 3弦8品 → 稳落 <b class="r">3弦10品(红点1)</b>',
+    stepsHtml: '3弦9/10品(<b class="r">红点1</b>) → 2弦9品(b3) → 11品(4) → 冲上 <b>2弦13品(5)</b> → 顺着 13品 → <b class="b">12品(b5)</b> → 11品(4) → 9品(b3) 半音下楼梯 → <b class="r">3弦10品(1)</b> → 3弦8品(b7) → 4弦10品(5) → 3弦8品 → 稳落 <b class="r">3弦10品(红点1)</b>',
     dots: [
-      { s: 3, f: 9, label: '7/', dim: true, step: '1' },
-      { s: 3, f: 10, label: '1', role: 'root', halo: true, step: '1·7' },
-      { s: 2, f: 9, label: 'b3', step: '2' },
-      { s: 2, f: 11, label: '4', step: '3' },
-      { s: 2, f: 13, label: '5', step: '4' },
-      { s: 2, f: 12, label: 'b5', role: 'blue', step: '5' },
-      { s: 3, f: 8, label: 'b7', step: '6' },
-      { s: 4, f: 10, label: '5', step: '6' }
+      { s: 3, f: 9, label: '9/' },
+      { s: 3, f: 10, label: '1', role: 'root', halo: true },
+      { s: 2, f: 9, label: 'b3' },
+      { s: 2, f: 11, label: '4' },
+      { s: 2, f: 13, label: '5' },
+      { s: 2, f: 12, label: 'b5', role: 'blue' },
+      { s: 3, f: 8, label: 'b7' },
+      { s: 4, f: 10, label: '5' }
     ],
     arrows: [
       { from: [3, 9], to: [3, 10], dy: 20, ly: 10, label: '滑进', color: '#D94136' },
-      { from: [2, 13], to: [2, 11], dy: -22, ly: -5, label: '半音下楼', color: '#0284C7' },
-      { from: [3, 8], to: [4, 10], dy: 18, ly: 10, label: '兜底回家', color: '#1D56B8', dashed: true }
+      { from: [2, 13], to: [2, 11], dy: -22, ly: -5, label: '半音下楼', color: '#0284C7' }
     ],
     tab: '2弦(B): -------- 9 - 11 - 13 - 12 - 11 - 9 -------------------\n3弦(G): -- 9/10 ---------------------------- 10 - 8 ---- 8 - 10~\n4弦(D): -------------------------------------------- 10 ---------  ← 绕 4 弦 10 品再回红点 1 (F)',
     seq: [
@@ -388,16 +384,15 @@ export const TEACHER_LICKS = [
     fmin: 8, fmax: 12, viewMin: 8, viewMax: 13,
     stepsHtml: '<b>问句</b>：3弦9/10品(<b class="r">1</b>) → 2弦9品 → 11品 → <b>11品半音推放(b5)</b> → 9品 → <b class="r">3弦10品(1)</b><br><b>答句</b>：3弦9/10品(<b class="r">1</b>) → 2弦9品 → <b>2弦11品全音推住不放</b> → 趁保音小指拨 <b>1弦11品(b7)</b> → 回拨 2弦放弦回11品 → 9品 → 稳落 <b class="r">3弦10品(1)</b>',
     dots: [
-      { s: 3, f: 9, label: '7/', dim: true, step: '1' },
-      { s: 3, f: 10, label: '1', role: 'root', halo: true, step: '1·6' },
-      { s: 2, f: 9, label: 'b3', step: '2·5' },
-      { s: 2, f: 11, label: '4↗', step: '3' },
-      { s: 1, f: 11, label: 'b7', role: 'blue', step: '4' }
+      { s: 3, f: 9, label: '9/' },
+      { s: 3, f: 10, label: '1', role: 'root', halo: true },
+      { s: 2, f: 9, label: 'b3' },
+      { s: 2, f: 11, label: '4↗', role: 'blue' },
+      { s: 1, f: 11, label: 'b7', role: 'blue' }
     ],
     arrows: [
       { from: [3, 9], to: [3, 10], dy: 22, ly: 12, label: '滑进红点', color: '#D94136' },
-      { from: [2, 11], to: [1, 11], dx: 24, dy: 0, lx: 22, ly: 3, label: '推住抓1弦', color: '#0284C7' },
-      { from: [2, 9], to: [3, 10], dy: 12, dashed: true, color: '#1D56B8' }
+      { from: [2, 11], to: [1, 11], dx: 24, dy: 0, lx: 22, ly: 3, label: '推住抓1弦', color: '#0284C7' }
     ],
     tab: '问句 | 2弦(B): ------ 9 - 11 - 11b12r11 - 9 ------\n     | 3弦(G): - 9/10 ----------------------- 10~\n答句 | 1弦(E): -------------------- 11 ---------------  ← 2弦推住时小指抓 1弦11品！\n     | 2弦(B): ------ 9 - 11b13 ------ (13)r11 - 9 ---\n     | 3弦(G): - 9/10 ---------------------------- 10~',
     seq: [
@@ -566,7 +561,21 @@ export function renderPhrasing(container, {audio, ready, stop, onBack}, initialI
       });
     });
   }
-  async function playSequence(seq, board, button, lick) {
+  function highlightTeacherStep(board, timelineEl, nowEl, seq, i) {
+    const [s, f, , opts] = seq[i];
+    flash(board, s, f);
+    if (opts?.slideToFret !== undefined) flash(board, s, opts.slideToFret);
+    if (timelineEl) timelineEl.querySelectorAll('.note-pill').forEach((p, idx) => p.classList.toggle('active', idx === i));
+    if (nowEl) {
+      const desc = opts?.slideToFret !== undefined ? `${s}弦 ${f}品 滑到 ${opts.slideToFret}品`
+        : opts?.bendStart && opts?.bendRelease ? `${s}弦 ${f}品 推弦顶放回`
+        : opts?.bend && opts?.bendRelease ? `${s}弦 ${f}品 ${opts.bend === 1 ? '半音' : '全音'}推放`
+        : opts?.bend ? `${s}弦 ${f}品 全音推弦 (+2品)`
+        : `${s}弦 ${f}品`;
+      nowEl.textContent = `▶ 第 ${i + 1} / ${seq.length} 音：${desc}`;
+    }
+  }
+  async function playSequence(seq, board, button, lick, timelineEl = null, nowEl = null) {
     if (!await ready()) return;
     clearLickPlayback();
     button.textContent = '● 正在试听';
@@ -597,7 +606,7 @@ export function renderPhrasing(container, {audio, ready, stop, onBack}, initialI
         bendStart,
         bendRelease
       });
-      const t = setTimeout(() => { lickTimers.delete(t); flash(board, s, f); if (explicitSlide) flash(board, s, opts.slideToFret); }, Math.max(0, (noteTime - audio.context.currentTime) * 1000));
+      const t = setTimeout(() => { lickTimers.delete(t); highlightTeacherStep(board, timelineEl, nowEl, seq, i); }, Math.max(0, (noteTime - audio.context.currentTime) * 1000));
       lickTimers.add(t);
     });
     const last = seq.at(-1);
@@ -725,6 +734,13 @@ export function renderPhrasing(container, {audio, ready, stop, onBack}, initialI
     return svg;
   }
 
+  function formatTeacherPill(s, f, opts) {
+    if (opts?.slideToFret !== undefined) return `${s}弦${f}/${opts.slideToFret}`;
+    if (opts?.bendStart && opts?.bendRelease) return `${s}弦${f}↘放`;
+    if (opts?.bend && opts?.bendRelease) return `${s}弦${f}${opts.bend === 1 ? '半推放' : '推放'}`;
+    if (opts?.bend) return `${s}弦${f}↗推`;
+    return `${s}弦${f}`;
+  }
   function renderTeacherView() {
     boxIndex = 'teacher';
     const transposed = BOXES.map(box => transposeBox(box, rootPc));
@@ -733,20 +749,20 @@ export function renderPhrasing(container, {audio, ready, stop, onBack}, initialI
     container.querySelector('#phrasing-boxes').innerHTML = transposed.map((tb, i) => `<button data-box="${i}" aria-pressed="false">把位 ${tb.id}<span>${tb.fmin}–${tb.fmax} 品</span></button>`).join('')
       + `<button data-box="teacher" class="selected" aria-pressed="true">老师作业<span>4 条 · ${fmin}–${fmax} 品</span></button>`;
     container.querySelectorAll('#phrasing-boxes button').forEach((button, i) => button.onclick = () => { clearLickPlayback(); if (button.dataset.box === 'teacher') renderTeacherView(); else renderBox(i); });
-    container.querySelector('#phrasing-legend').innerHTML = `<span class="root-key">● 红点 1 · ${rn} 大本营</span><span class="blue-key">● 蓝点 b5 / 特色高音</span><span>老师示范的 4 条把位 4 进阶乐句 · 支持 0.7× 慢速扒句与 12 小节伴奏</span>`;
+    container.querySelector('#phrasing-legend').innerHTML = `<span class="root-key">● 红点 1 · ${rn} 大本营</span><span class="blue-key">● 蓝点 b5 / 推弦重点</span><span>点击下方逐音条或「▶ 试听」，与指板 1 对 1 同步点亮</span>`;
     jamMap = new Map(); islandBoard = null;
     const root = container.querySelector('#phrasing-content');
     root.innerHTML = `
       <div class="box-banner">
         <div>
           <h2>老师示范作业 · 把位 4 四条布鲁斯进阶乐句</h2>
-          <p>全部围绕 3 弦 ${10 + licks[0].shift} 品红点 1 展开，覆盖 b5 迂回、滑进红点、全音推放与推弦保音跨 1 弦高潮。</p>
+          <p>全部围绕 3 弦 ${10 + licks[0].shift} 品红点 1 展开，每条配有「逐音同步条」，点单个音或试听都能直接对照指板位置。</p>
         </div>
         <span class="box-pill">${rn} 小调 · ${fmin}–${fmax} 品</span>
       </div>
       <div class="panel">
-        <div class="card-tag">老师课上示范 · 4 条原版扒谱（支持 0.7× 慢速 + 伴奏合练）</div>
-        <h3>先开 0.7× 慢速听顺推滑弦节奏，再切 1.0× 跟着 12 小节伴奏合练</h3>
+        <div class="card-tag">老师课上示范 · 4 条原版扒谱（逐音同步指板 + 0.7× 慢速 + 伴奏合练）</div>
+        <h3>先点下方逐音条一步步核对弦品，再开 0.7× 慢速试听、最后开 12 小节伴奏合弹</h3>
         <div class="licks-grid">
           ${licks.map((lick, idx) => `
             <div class="lick-box">
@@ -758,7 +774,9 @@ export function renderPhrasing(container, {audio, ready, stop, onBack}, initialI
                 </div>
               </div>
               <div class="steps-line">${lick.stepsHtml}</div>
+              <div class="note-now" id="teacher-now-${idx}">点击下方任意音符或「▶ 试听」，指板与音符条 1 对 1 同步点亮</div>
               <div class="svg-wrap" id="teacher-board-${idx}"></div>
+              <div class="note-timeline" id="teacher-timeline-${idx}">${lick.seq.map(([s, f, , opts], i) => `<button type="button" class="note-pill${opts?.bend || opts?.bendStart ? ' is-bend' : opts?.slideToFret !== undefined ? ' is-slide' : ''}" data-step-idx="${i}"><small>${i + 1}</small><span>${formatTeacherPill(s, f, opts)}</span></button>`).join('')}</div>
               <div class="tab-box" role="region" aria-label="吉他 TAB" tabindex="0">${lick.tab}</div>
             </div>`).join('')}
         </div>
@@ -773,7 +791,25 @@ export function renderPhrasing(container, {audio, ready, stop, onBack}, initialI
         dots: lick.dots,
         arrows: lick.arrows
       });
-      container.querySelector(`#teacher-play-${idx}`).onclick = () => playSequence(lick.seq, board, container.querySelector(`#teacher-play-${idx}`), lick);
+      const timelineEl = container.querySelector(`#teacher-timeline-${idx}`);
+      const nowEl = container.querySelector(`#teacher-now-${idx}`);
+      timelineEl.querySelectorAll('.note-pill').forEach((pill, i) => {
+        pill.onclick = async () => {
+          if (!await ready()) return;
+          const [s, f, , opts] = lick.seq[i];
+          audio.playNote(TUNING[s] + f, {
+            duration: 1.0,
+            velocity: .8,
+            bendSemitones: opts?.bend || 0,
+            bendStart: opts?.bendStart || 0,
+            bendRelease: Boolean(opts?.bendRelease),
+            slideToMidi: opts?.slideToFret !== undefined ? TUNING[s] + opts.slideToFret : null,
+            slideDuration: .16
+          });
+          highlightTeacherStep(board, timelineEl, nowEl, lick.seq, i);
+        };
+      });
+      container.querySelector(`#teacher-play-${idx}`).onclick = () => playSequence(lick.seq, board, container.querySelector(`#teacher-play-${idx}`), lick, timelineEl, nowEl);
     });
   }
 

@@ -62,63 +62,88 @@ export function getItteSectionChords(sectionId = 'verse') {
 export const ITTE_RIFFS = [
   {
     id: 'intro-a',
-    title: '① 前奏招牌主音 A（12–15 品核心句）',
-    badge: '最洗脑 · A 小调五声',
+    title: '① 前奏招牌主音 A（原版 2弦15品全音推放）',
+    badge: '12–15 品 · 与你练的原版同步',
     fmin: 12, fmax: 15, viewMin: 12, viewMax: 16,
-    stepsHtml: '食指管 12 品、中指管 13 品、无名指管 14 品、小指管 15 品：<b>2弦15-13-15</b> → <b>1弦12</b> → 2弦15-13 → 3弦14 → 2弦13 → <b>3弦12-12-14</b> 落稳！',
+    stepsHtml: '完全按原版指法：<b>2弦15 → 13 → 15</b> → <b>2弦15b17r15 全音推放</b> → 2弦13 → 3弦14 → 2弦13 → <b>3弦12-12-14</b> 落稳！（点下方音符条可逐个试听核对指板）',
     dots: [
-      { s: 2, f: 15, label: 'D', step: '1' },
-      { s: 2, f: 13, label: 'C', step: '2' },
-      { s: 1, f: 12, label: 'E', role: 'blue', step: '3' },
-      { s: 3, f: 14, label: 'A', role: 'root', halo: true, step: '4·6' },
-      { s: 3, f: 12, label: 'G', step: '5' }
+      { s: 2, f: 15, label: '15↗', role: 'blue' },
+      { s: 2, f: 13, label: '13' },
+      { s: 3, f: 14, label: '14', role: 'root', halo: true },
+      { s: 3, f: 12, label: '12' }
     ],
-    tab: '1弦(E): ---------- 12 --------------------------\n2弦(B): -- 15 - 13 - 15 - 15 - 13 ---- 13 -----\n3弦(G): -------------------------- 14 --- 12-12-14~',
+    tab: '2弦(B): -- 15 - 13 - 15 - 15b17r15 - 13 ---- 13 -----------\n3弦(G): -------------------------------- 14 --- 12 - 12 - 14~',
     seq: [
-      [2, 15, 0], [2, 13, 1], [2, 15, 2], [1, 12, 3],
-      [2, 15, 4], [2, 13, 5], [3, 14, 6], [2, 13, 7],
-      [3, 12, 8.5], [3, 12, 9.5], [3, 14, 10.5]
-    ]
+      [2, 15, 0], [2, 13, 1], [2, 15, 2],
+      [2, 15, 3, { bend: 2, bendRelease: true, duration: 2.2, tag: '推放' }],
+      [2, 13, 5.5], [3, 14, 6.5], [2, 13, 7.5],
+      [3, 12, 9], [3, 12, 10], [3, 14, 11, { duration: 2.4 }]
+    ],
+    loopSteps: 13.5
   },
   {
     id: 'intro-b',
-    title: '② 前奏高潮上扬 B（12–17 品伸展句）',
-    badge: '情绪拉高 · 1弦 17 品',
+    title: '② 前奏高潮上扬 B（2弦15/17 滑音换把上 1弦17品）',
+    badge: '12–17 品 · 滑音换把',
     fmin: 12, fmax: 17, viewMin: 12, viewMax: 17,
-    stepsHtml: '从 2 弦 15 品切上 <b>1弦15 → 17 → 15</b>，接着顺着 <b>2弦17 → 15 → 13 → 15 → 13</b> 阶梯回落，稳落 <b class="r">3弦14品(A)</b>。',
+    stepsHtml: '<b>2弦15/17 整手滑音换把</b>（滑全程按实别松劲！）→ 切上 <b>1弦15 → 17 → 15</b> → 顺着 <b>2弦17 → 15 → 13 → 15 → 13</b> 回落 <b class="r">3弦14品(A)</b>。',
     dots: [
-      { s: 2, f: 15, label: 'D', step: '1' },
-      { s: 1, f: 15, label: 'G', step: '2' },
-      { s: 1, f: 17, label: 'A', role: 'root', halo: true, step: '3' },
-      { s: 2, f: 17, label: 'E', role: 'blue', step: '4' },
-      { s: 2, f: 13, label: 'C', step: '5' },
-      { s: 3, f: 14, label: 'A', role: 'root', halo: true, step: '6' }
+      { s: 2, f: 15, label: '15/' },
+      { s: 2, f: 17, label: '17', role: 'blue' },
+      { s: 1, f: 15, label: '15' },
+      { s: 1, f: 17, label: '17', role: 'root', halo: true },
+      { s: 2, f: 13, label: '13' },
+      { s: 3, f: 14, label: '14', role: 'root', halo: true }
     ],
-    tab: '1弦(E): ----- 15 - 17 - 15 ---------------------\n2弦(B): - 15 --------------- 17 - 15 - 13 - 15 - 13\n3弦(G): -------------------------------------------- 14~',
+    tab: '1弦(E): ---------- 15 - 17 - 15 ---------------------\n2弦(B): -- 15/17 --------------- 17 - 15 - 13 - 15 - 13\n3弦(G): ------------------------------------------------ 14~',
     seq: [
-      [2, 15, 0], [1, 15, 1], [1, 17, 2], [1, 15, 3],
-      [2, 17, 4], [2, 15, 5], [2, 13, 6], [2, 15, 7],
-      [2, 13, 8], [3, 14, 9.5]
-    ]
+      [2, 15, 0, { slideToFret: 17, duration: 1.5, tag: '滑17' }],
+      [1, 15, 1.5], [1, 17, 2.5], [1, 15, 3.5],
+      [2, 17, 4.5], [2, 15, 5.5], [2, 13, 6.5], [2, 15, 7.5],
+      [2, 13, 8.5], [3, 14, 10, { duration: 2.4 }]
+    ],
+    loopSteps: 12.5
+  },
+  {
+    id: 'intro-end',
+    title: '③ 前奏半音下行收尾（E → D# → D → C）',
+    badge: '10–14 品 · 结尾控力',
+    fmin: 10, fmax: 14, viewMin: 10, viewMax: 15,
+    stepsHtml: '3弦12 → 14 → 12 过渡后，切 4 弦走 <b>14(E) → 13(D#) → 12(D) → 10(C)</b> 半音下行收尾；右手收两成力道，让粗弦音量与前面高音均匀衔接。',
+    dots: [
+      { s: 3, f: 12, label: '12' },
+      { s: 3, f: 14, label: '14' },
+      { s: 4, f: 14, label: '14' },
+      { s: 4, f: 13, label: '13', role: 'blue' },
+      { s: 4, f: 12, label: '12' },
+      { s: 4, f: 10, label: '10', role: 'root', halo: true }
+    ],
+    tab: '3弦(G): -- 12 - 14 - 12 ----------------------\n4弦(D): ---------------- 14 - 13 - 12 - 10~ --',
+    seq: [
+      [3, 12, 0], [3, 14, 1], [3, 12, 2],
+      [4, 14, 3], [4, 13, 4], [4, 12, 5], [4, 10, 6, { duration: 3.0 }]
+    ],
+    loopSteps: 9.5
   },
   {
     id: 'chorus-lead',
-    title: '③ 副歌高频推进 Riff（支持 +1 品转调）',
+    title: '④ 副歌高频推进 Riff（支持 +1 品转调）',
     badge: '副歌伴唱 · 交替拨弦',
     fmin: 12, fmax: 15, viewMin: 12, viewMax: 16,
-    stepsHtml: '围着 <b>2弦13/15</b> 和 <b>3弦12</b> 做八分音符高频交替推进，重点练右手手腕放松与邻弦消音；点上方「+1 品转调」可直接练结尾升调版。',
+    stepsHtml: '围着 <b>2弦13/15</b> 和 <b>3弦12</b> 做八分音符高频交替推进，点上方「+1 品转调」可直接练结尾升调版。',
     dots: [
-      { s: 2, f: 13, label: 'C', role: 'root', halo: true, step: '1' },
-      { s: 2, f: 15, label: 'D', step: '2' },
-      { s: 3, f: 12, label: 'G', step: '3' },
-      { s: 1, f: 12, label: 'E', role: 'blue', step: '4' }
+      { s: 2, f: 13, label: '13', role: 'root', halo: true },
+      { s: 2, f: 15, label: '15' },
+      { s: 3, f: 12, label: '12' },
+      { s: 1, f: 12, label: '12', role: 'blue' }
     ],
     tab: '1弦(E): ----------------------------- 12 -------\n2弦(B): -- 13 - 15 - 13 ---- 13 - 15 ---- 15 - 13\n3弦(G): ---------------- 12 --------------------',
     seq: [
       [2, 13, 0], [2, 15, 1], [2, 13, 2], [3, 12, 3],
       [2, 13, 4], [2, 15, 5], [1, 12, 6], [2, 15, 7],
-      [2, 13, 8]
-    ]
+      [2, 13, 8, { duration: 2.0 }]
+    ],
+    loopSteps: 10
   }
 ];
 
@@ -128,21 +153,21 @@ export const ITTE_SOLO_PHRASES = [
     title: 'Solo ① · 起手推弦切入（12–15 品）',
     badge: 'Solo 入门句 · 2弦推弦',
     fmin: 12, fmax: 15, viewMin: 12, viewMax: 16,
-    stepsHtml: '从 <b class="r">3弦14(A)</b> ↔ 3弦12(G) 预热，紧接着 <b>2弦13 → 2弦15b17 全音推弦</b>（三指合力 + 右手护住 3 弦别呲！），回落 2弦13 → 3弦14-12 → 4弦14-12。',
+    stepsHtml: '从 <b class="r">3弦14</b> ↔ 3弦12 预热，紧接着 <b>2弦13 → 2弦15b17 全音推弦</b>（三指合力 + 右手护住 3 弦别呲！），回落 2弦13 → 3弦14-12 → 4弦14-12。',
     dots: [
-      { s: 3, f: 14, label: 'A', role: 'root', halo: true, step: '1·4' },
-      { s: 3, f: 12, label: 'G', step: '1' },
-      { s: 2, f: 13, label: 'C', step: '2' },
-      { s: 2, f: 15, label: 'D↗', role: 'blue', step: '3' },
-      { s: 4, f: 14, label: 'E', step: '5' },
-      { s: 4, f: 12, label: 'D', step: '6' }
+      { s: 3, f: 14, label: '14', role: 'root', halo: true },
+      { s: 3, f: 12, label: '12' },
+      { s: 2, f: 13, label: '13' },
+      { s: 2, f: 15, label: '15↗', role: 'blue' },
+      { s: 4, f: 14, label: '14' },
+      { s: 4, f: 12, label: '12' }
     ],
     tab: '2弦(B): ---------- 13 - 15b17 - 13 - 15 ---------------\n3弦(G): - 14-12-14 ---------------------- 14-12-14 ----\n4弦(D): ------------------------------------------- 14-12',
     seq: [
       [3, 14, 0], [3, 12, 1], [3, 14, 2],
-      [2, 13, 3], [2, 15, 4, { bend: 2, duration: 2.2 }],
+      [2, 13, 3], [2, 15, 4, { bend: 2, duration: 2.2, tag: '全推' }],
       [2, 13, 6], [2, 15, 7], [3, 14, 8], [3, 12, 9],
-      [3, 14, 10], [4, 14, 11], [4, 12, 12]
+      [3, 14, 10], [4, 14, 11], [4, 12, 12, { duration: 2.0 }]
     ],
     loopSteps: 14
   },
@@ -151,21 +176,21 @@ export const ITTE_SOLO_PHRASES = [
     title: 'Solo ② · 中把位跑句衔接（9–14 品）',
     badge: '换把过渡 · 滑回高把位',
     fmin: 9, fmax: 14, viewMin: 9, viewMax: 14,
-    stepsHtml: '退到 10–13 品把位跑 <b>2弦10-12-13-12-10</b> 接 3弦12-10-12，再用 <b>3弦9品 滑上 12 → 14品(A)</b> 顺滑切回高把位，为下一句机枪段做准备！',
+    stepsHtml: '退到 10–13 品把位跑 <b>2弦10-12-13-12-10</b> 接 3弦12-10-12，再用 <b>3弦9/12 滑上 14品</b> 顺滑切回高把位，为下一句机枪段做准备！',
     dots: [
-      { s: 2, f: 10, label: 'A', role: 'root', halo: true, step: '1' },
-      { s: 2, f: 12, label: 'B', step: '2' },
-      { s: 2, f: 13, label: 'C', role: 'blue', step: '3' },
-      { s: 3, f: 12, label: 'G', step: '4' },
-      { s: 3, f: 10, label: 'F', step: '4' },
-      { s: 3, f: 9, label: 'E/', step: '5' },
-      { s: 3, f: 14, label: 'A', role: 'root', halo: true, step: '6' }
+      { s: 2, f: 10, label: '10', role: 'root', halo: true },
+      { s: 2, f: 12, label: '12' },
+      { s: 2, f: 13, label: '13', role: 'blue' },
+      { s: 3, f: 12, label: '12' },
+      { s: 3, f: 10, label: '10' },
+      { s: 3, f: 9, label: '9/' },
+      { s: 3, f: 14, label: '14', role: 'root', halo: true }
     ],
     tab: '2弦(B): - 10-12-13-12-10 ------------------------------\n3弦(G): ----------------- 12-10-12 -- 9/12 - 14 - 12-14',
     seq: [
       [2, 10, 0], [2, 12, 1], [2, 13, 2], [2, 12, 3], [2, 10, 4],
       [3, 12, 5], [3, 10, 6], [3, 12, 7],
-      [3, 9, 8.5, { slideToFret: 12, duration: 1.2 }], [3, 14, 10], [3, 12, 11], [3, 14, 12]
+      [3, 9, 8.5, { slideToFret: 12, duration: 1.2, tag: '滑12' }], [3, 14, 10], [3, 12, 11], [3, 14, 12, { duration: 2.0 }]
     ],
     loopSteps: 14
   },
@@ -174,11 +199,11 @@ export const ITTE_SOLO_PHRASES = [
     title: 'Solo ③ · 招牌「12-15-12-15」高速机枪循环（核心难点！）',
     badge: '最难最燃 · 建议 90 BPM 循环磨',
     fmin: 12, fmax: 15, viewMin: 12, viewMax: 16,
-    stepsHtml: '整首 Solo 最爽也最容易卡壳的一段！核心就 4 个音不断重复：<b>1弦12 → 1弦15 勾回 1弦12 → 2弦15</b>（食指死钉 1弦12，小指/无名指击勾 1弦15，无名指按 2弦15）。点右侧「🔁 循环磨」从 <b>90 BPM</b> 练匀再每次 +5！',
+    stepsHtml: '核心就 4 个音不断重复：<b>1弦12 → 1弦15 勾回 1弦12 → 2弦15</b>（食指死钉 1弦12，小指击勾 1弦15，无名指按 2弦15）。点「🔁 循环磨」从 <b>90 BPM</b> 练匀再每次 +5！',
     dots: [
-      { s: 1, f: 12, label: 'E', role: 'root', halo: true, step: '1·3' },
-      { s: 1, f: 15, label: 'G', role: 'blue', step: '2' },
-      { s: 2, f: 15, label: 'D', step: '4' }
+      { s: 1, f: 12, label: '12', role: 'root', halo: true },
+      { s: 1, f: 15, label: '15', role: 'blue' },
+      { s: 2, f: 15, label: '15' }
     ],
     tab: '1弦(E): - 12h15p12 --- 12h15p12 --- 12h15p12 --- 12h15p12 -\n2弦(B): ----------- 15 ---------- 15 ---------- 15 ---------- 15',
     seq: [
@@ -196,16 +221,16 @@ export const ITTE_SOLO_PHRASES = [
     fmin: 12, fmax: 17, viewMin: 12, viewMax: 17,
     stepsHtml: '<b>2弦15b17</b> 连续两次干脆的全音推弦，切上 <b>1弦15 → 17 → 15</b> 顶到最高音，再顺着 2弦15-13-15-13 稳落 <b class="r">3弦14品(A)</b> 揉弦收尾！',
     dots: [
-      { s: 2, f: 15, label: 'D↗', role: 'blue', step: '1' },
-      { s: 1, f: 15, label: 'G', step: '2' },
-      { s: 1, f: 17, label: 'A', role: 'root', halo: true, step: '3' },
-      { s: 2, f: 13, label: 'C', step: '4' },
-      { s: 3, f: 14, label: 'A', role: 'root', halo: true, step: '5' }
+      { s: 2, f: 15, label: '15↗', role: 'blue' },
+      { s: 1, f: 15, label: '15' },
+      { s: 1, f: 17, label: '17', role: 'root', halo: true },
+      { s: 2, f: 13, label: '13' },
+      { s: 3, f: 14, label: '14', role: 'root', halo: true }
     ],
     tab: '1弦(E): ------------- 15 - 17 - 15 ------------------\n2弦(B): - 15b17 - 15b17 ------------ 15 - 13 - 15 - 13\n3弦(G): ----------------------------------------------- 14~',
     seq: [
-      [2, 15, 0, { bend: 2, duration: 1.8 }],
-      [2, 15, 2, { bend: 2, duration: 1.8 }],
+      [2, 15, 0, { bend: 2, duration: 1.8, tag: '全推' }],
+      [2, 15, 2, { bend: 2, duration: 1.8, tag: '全推' }],
       [1, 15, 4], [1, 17, 5], [1, 15, 6],
       [2, 15, 7], [2, 13, 8], [2, 15, 9], [2, 13, 10],
       [3, 14, 11, { duration: 3.0 }]
@@ -232,12 +257,19 @@ export function transposeRiff(riff, shift = 0) {
     fmax: riff.fmax + shift,
     viewMin: riff.viewMin + shift,
     viewMax: riff.viewMax + shift,
-    dots: riff.dots.map(d => ({ ...d, f: d.f + shift })),
+    dots: riff.dots.map(d => ({ ...d, f: d.f + shift, label: d.label.replace(/\d+/, n => String(Number(n) + shift)) })),
     tab: shiftTabLine(riff.tab, shift),
     seq: riff.seq.map(([s, f, b, opts]) => opts
-      ? [s, f + shift, b, opts.slideToFret !== undefined ? { ...opts, slideToFret: opts.slideToFret + shift } : { ...opts }]
+      ? [s, f + shift, b, opts.slideToFret !== undefined ? { ...opts, slideToFret: opts.slideToFret + shift, tag: `滑${opts.slideToFret + shift}` } : { ...opts }]
       : [s, f + shift, b])
   };
+}
+
+function formatNotePill(s, f, opts) {
+  if (opts?.slideToFret !== undefined) return `${s}弦${f}/${opts.slideToFret}`;
+  if (opts?.bend && opts?.bendRelease) return `${s}弦${f}↗↘`;
+  if (opts?.bend) return `${s}弦${f}↗`;
+  return `${s}弦${f}`;
 }
 
 export function renderSongLab(container, { audio, ready, stop }) {
@@ -256,7 +288,8 @@ export function renderSongLab(container, { audio, ready, stop }) {
     timers.forEach(clearTimeout);
     timers.clear();
     container.querySelectorAll('.song-play-btn').forEach(b => { b.textContent = b.dataset.label; b.classList.remove('selected'); });
-    container.querySelectorAll('.flash').forEach(n => n.classList.remove('flash'));
+    container.querySelectorAll('.flash, .note-pill.active').forEach(n => n.classList.remove('flash', 'active'));
+    container.querySelectorAll('.note-now').forEach(n => { n.textContent = '点击下方任意音符或「▶ 试听」，指板与音符条 1 对 1 同步点亮'; });
   }
 
   function stopBacking() {
@@ -318,12 +351,8 @@ export function renderSongLab(container, { audio, ready, stop }) {
       const fill = d.role === 'root' ? 'var(--root)' : d.role === 'blue' ? 'var(--blue)' : 'var(--dot-color)';
       const g = el('g', { class: 'clickable-dot', tabindex: '0', role: 'button', 'aria-label': `${d.s}弦${d.f}品`, 'data-string': d.s, 'data-fret': d.f });
       if (d.halo) g.append(el('circle', { cx, cy, r: 15, fill: 'none', stroke: 'var(--root)', 'stroke-width': 2, 'stroke-dasharray': '3 2', opacity: '0.75' }));
-      g.append(el('circle', { class: 'main-dot', cx, cy, r: 11, fill, stroke: '#FFFFFF', 'stroke-width': 1.5 }));
+      g.append(el('circle', { class: 'main-dot', cx, cy, r: 11.5, fill, stroke: '#FFFFFF', 'stroke-width': 1.6 }));
       g.append(el('text', { x: cx, y: cy + 4, 'text-anchor': 'middle', fill: d.role === 'blue' ? 'var(--blue-dot-text)' : '#FFFFFF', 'font-size': d.label.length > 2 ? '9' : '10.5', 'font-weight': '750', 'pointer-events': 'none' }, d.label));
-      if (d.step) {
-        g.append(el('circle', { cx: cx + 11, cy: cy - 9.5, r: 7, fill: 'var(--accent)', stroke: '#FFFFFF', 'stroke-width': 1.1 }));
-        g.append(el('text', { x: cx + 11, y: cy - 6.5, 'text-anchor': 'middle', fill: '#FFFFFF', 'font-size': '8.5', 'font-weight': '800', 'pointer-events': 'none' }, d.step));
-      }
       const play = async () => { if (await ready()) { audio.playNote(TUNING[d.s] + d.f, { duration: 1.1 }); flash(svg, d.s, d.f); } };
       g.addEventListener('click', play);
       g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
@@ -333,7 +362,23 @@ export function renderSongLab(container, { audio, ready, stop }) {
     return svg;
   }
 
-  function schedulePhraseOnce(riff, board, speedFactor) {
+  function highlightStep(board, timelineEl, nowEl, seq, i) {
+    const [s, f, , opts] = seq[i];
+    flash(board, s, f);
+    if (opts?.slideToFret !== undefined) flash(board, s, opts.slideToFret);
+    if (timelineEl) {
+      timelineEl.querySelectorAll('.note-pill').forEach((p, idx) => p.classList.toggle('active', idx === i));
+    }
+    if (nowEl) {
+      const desc = opts?.slideToFret !== undefined ? `${s}弦 ${f}品 滑到 ${opts.slideToFret}品`
+        : opts?.bend && opts?.bendRelease ? `${s}弦 ${f}品 全音推放`
+        : opts?.bend ? `${s}弦 ${f}品 全音推弦 (+2品音高)`
+        : `${s}弦 ${f}品`;
+      nowEl.textContent = `▶ 第 ${i + 1} / ${seq.length} 音：${desc}`;
+    }
+  }
+
+  function schedulePhraseOnce(riff, board, timelineEl, nowEl, speedFactor) {
     const eighthSec = (60 / bpm) / 2 / speedFactor;
     const base = audio.context.currentTime + 0.04;
     riff.seq.forEach(([s, f, step, opts], i) => {
@@ -347,13 +392,13 @@ export function renderSongLab(container, { audio, ready, stop }) {
         duration: dur,
         velocity: 0.78,
         bendSemitones: opts?.bend || 0,
+        bendRelease: Boolean(opts?.bendRelease),
         slideToMidi: opts?.slideToFret !== undefined ? TUNING[s] + opts.slideToFret : null,
         slideDuration: opts?.slideToFret !== undefined ? eighthSec * 0.7 : 0.12
       });
       const tid = setTimeout(() => {
         timers.delete(tid);
-        flash(board, s, f);
-        if (opts?.slideToFret !== undefined) flash(board, s, opts.slideToFret);
+        highlightStep(board, timelineEl, nowEl, riff.seq, i);
       }, Math.max(0, (t - audio.context.currentTime) * 1000));
       timers.add(tid);
     });
@@ -361,7 +406,7 @@ export function renderSongLab(container, { audio, ready, stop }) {
     return Math.max(300, totalSteps * eighthSec * 1000);
   }
 
-  async function playRiff(riff, board, button, speedFactor = 1, loop = false) {
+  async function playRiff(riff, board, timelineEl, nowEl, button, speedFactor = 1, loop = false) {
     if (loop && loopingId === button.id) { clearRiffTimers(); return; }
     if (!await ready()) return;
     clearRiffTimers();
@@ -371,13 +416,13 @@ export function renderSongLab(container, { audio, ready, stop }) {
       loopingId = button.id;
       const run = () => {
         if (loopingId !== button.id) return;
-        const ms = schedulePhraseOnce(riff, board, speedFactor);
+        const ms = schedulePhraseOnce(riff, board, timelineEl, nowEl, speedFactor);
         const tid = setTimeout(() => { timers.delete(tid); run(); }, ms);
         timers.add(tid);
       };
       run();
     } else {
-      const ms = schedulePhraseOnce(riff, board, speedFactor);
+      const ms = schedulePhraseOnce(riff, board, timelineEl, nowEl, speedFactor);
       const endTid = setTimeout(() => { timers.delete(endTid); clearRiffTimers(); }, ms + 120);
       timers.add(endTid);
     }
@@ -419,6 +464,10 @@ export function renderSongLab(container, { audio, ready, stop }) {
   }
 
   function renderCard(r, prefix, idx, allowLoop = false) {
+    const pills = r.seq.map(([s, f, , opts], i) => {
+      const cls = opts?.bend ? 'note-pill is-bend' : opts?.slideToFret !== undefined ? 'note-pill is-slide' : 'note-pill';
+      return `<button type="button" class="${cls}" data-step-idx="${i}"><small>${i + 1}</small><span>${formatNotePill(s, f, opts)}</span></button>`;
+    }).join('');
     return `
       <div class="lick-box">
         <div class="lick-header">
@@ -431,9 +480,35 @@ export function renderSongLab(container, { audio, ready, stop }) {
           </div>
         </div>
         <div class="steps-line">${r.stepsHtml}</div>
+        <div class="note-now" id="${prefix}-now-${idx}">点击下方任意音符或「▶ 试听」，指板与音符条 1 对 1 同步点亮</div>
         <div class="svg-wrap" id="${prefix}-board-${idx}"></div>
+        <div class="note-timeline" id="${prefix}-timeline-${idx}">${pills}</div>
         <div class="tab-box" role="region" aria-label="吉他 TAB" tabindex="0">${r.tab}</div>
       </div>`;
+  }
+
+  function bindCard(r, prefix, idx) {
+    const board = makeBoard($(`#${prefix}-board-${idx}`), r);
+    const timelineEl = $(`#${prefix}-timeline-${idx}`);
+    const nowEl = $(`#${prefix}-now-${idx}`);
+    timelineEl.querySelectorAll('.note-pill').forEach((pill, i) => {
+      pill.onclick = async () => {
+        if (!await ready()) return;
+        const [s, f, , opts] = r.seq[i];
+        audio.playNote(TUNING[s] + f, {
+          duration: 1.0,
+          velocity: 0.8,
+          bendSemitones: opts?.bend || 0,
+          bendRelease: Boolean(opts?.bendRelease),
+          slideToMidi: opts?.slideToFret !== undefined ? TUNING[s] + opts.slideToFret : null,
+          slideDuration: 0.16
+        });
+        highlightStep(board, timelineEl, nowEl, r.seq, i);
+      };
+    });
+    $(`#${prefix}-play-${idx}`).onclick = () => playRiff(r, board, timelineEl, nowEl, $(`#${prefix}-play-${idx}`), 1, false);
+    $(`#${prefix}-slow-${idx}`).onclick = () => playRiff(r, board, timelineEl, nowEl, $(`#${prefix}-slow-${idx}`), 0.7, false);
+    $(`#${prefix}-loop-${idx}`).onclick = () => playRiff(r, board, timelineEl, nowEl, $(`#${prefix}-loop-${idx}`), 1, true);
   }
 
   function render() {
@@ -445,7 +520,7 @@ export function renderSongLab(container, { audio, ready, stop }) {
         <div>
           <span class="eyebrow">08 / SONG PRACTICE · YORUSHIKA</span>
           <h2>ヨルシカ · 《言って。》实战练习台</h2>
-          <p>原调 C 大调（A 小调）· 原速 180 BPM · 含 4-5-3-6 伴奏循环、前奏主音与 4 段吉他 Solo 慢速循环攻克。</p>
+          <p>原调 C 大调（A 小调）· 原速 180 BPM · 每段均配有「逐音同步条」，点任意音符或试听时与指板 1 对 1 高亮对齐。</p>
         </div>
         <span class="pill">Key: ${modulate ? 'Db (+1 升调)' : 'C / Am'} · 目标 180 BPM</span>
       </div>
@@ -470,8 +545,8 @@ export function renderSongLab(container, { audio, ready, stop }) {
         </div>
       </div>
       <div class="panel">
-        <div class="card-tag">🔥 吉他 Solo 分段攻克 · 4 句原版拆解（支持单句「🔁 循环磨」+ 真实全音推弦）</div>
-        <h3>Solo 难点全拆成 4 小段：先拉到 90 BPM 把第 ③ 句机枪循环磨匀，再逐步加到 180 BPM！</h3>
+        <div class="card-tag">🔥 吉他 Solo 分段攻克 · 4 句原版拆解（逐音同步指板 + 单句「🔁 循环磨」）</div>
+        <h3>先拉到 90 BPM 逐音点亮看清每个把位，再用「🔁 循环磨」把第 ③ 句机枪循环磨匀</h3>
         <div class="licks-grid">
           ${ITTE_SOLO_PHRASES.map((s, idx) => renderCard(s, 'solo', idx, true)).join('')}
         </div>
@@ -487,8 +562,8 @@ export function renderSongLab(container, { audio, ready, stop }) {
         </div>
       </div>
       <div class="panel">
-        <div class="card-tag">前奏 & 副歌主音精练 · 12–17 品高把位</div>
-        <h3>跟着上方「前奏 / 主歌」伴奏循环合弹这 3 段标志性旋律</h3>
+        <div class="card-tag">前奏原版 & 副歌主音精练 · 10–17 品（已对齐 2弦15品推放 + 15/17 滑音换把 + 半音收尾）</div>
+        <h3>跟着上方「前奏 / 主歌」伴奏循环合弹，点击逐音条可单步核对每一个品格</h3>
         <div class="licks-grid">
           ${riffs.map((r, idx) => renderCard(r, 'song', idx, true)).join('')}
         </div>
@@ -536,19 +611,8 @@ export function renderSongLab(container, { audio, ready, stop }) {
       };
     });
 
-    ITTE_SOLO_PHRASES.forEach((s, idx) => {
-      const board = makeBoard($(`#solo-board-${idx}`), s);
-      $(`#solo-play-${idx}`).onclick = () => playRiff(s, board, $(`#solo-play-${idx}`), 1, false);
-      $(`#solo-slow-${idx}`).onclick = () => playRiff(s, board, $(`#solo-slow-${idx}`), 0.7, false);
-      $(`#solo-loop-${idx}`).onclick = () => playRiff(s, board, $(`#solo-loop-${idx}`), 1, true);
-    });
-
-    riffs.forEach((r, idx) => {
-      const board = makeBoard($(`#song-board-${idx}`), r);
-      $(`#song-play-${idx}`).onclick = () => playRiff(r, board, $(`#song-play-${idx}`), 1, false);
-      $(`#song-slow-${idx}`).onclick = () => playRiff(r, board, $(`#song-slow-${idx}`), 0.7, false);
-      $(`#song-loop-${idx}`).onclick = () => playRiff(r, board, $(`#song-loop-${idx}`), 1, true);
-    });
+    ITTE_SOLO_PHRASES.forEach((s, idx) => bindCard(s, 'solo', idx));
+    riffs.forEach((r, idx) => bindCard(r, 'song', idx));
   }
 
   render();

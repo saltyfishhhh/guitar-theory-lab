@@ -1,10 +1,10 @@
 import {SHARP_NAMES,FLAT_NAMES,FLAT_KEYS,MAJOR_STEPS,CHORD_TYPES,mod,getNoteName,buildMajorScale,buildChord,buildDiatonicChords,STANDARD_TUNING,fretToMidi,getGuitarVoicing,getStandardChordVoicing,getChordVoicingOptions,BEGINNER_CHORD_GROUPS,getMinorBluesPositions,getBluesVoicings} from './theory.js';
 import {GuitarAudio} from './audio.js';
 import {Fretboard} from './fretboard.js';
-import {renderPhrasing} from './phrasing.js';
+import {renderPhrasing} from './phrasing.js?v=20261225';
 import {renderCourse} from './fretboard-course.js';
 import {renderNoGuitarLab} from './no-guitar-lab.js';
-import {renderSongLab} from './song-lab.js?v=20261224b';
+import {renderSongLab} from './song-lab.js?v=20261225';
 import {renderTunerMetronome} from './tuner-metronome.js?v=20261224c';
 const $=id=>document.getElementById(id), audio=new GuitarAudio();
 const flat=pc=>FLAT_KEYS.has(FLAT_NAMES[pc]);
