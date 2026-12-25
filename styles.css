@@ -407,3 +407,21 @@ footer { max-width: 1280px; margin: 0 auto; padding: 22px 28px 32px; display: fl
 .note-pill.is-slide { border-color: var(--root-border); color: var(--root); }
 .note-pill.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 3px 10px rgba(10,132,255,.35); }
 .note-pill.active small { color: rgba(255,255,255,.85); }
+
+/* Guitar Pro Score Studio */
+.gp-num { width: 64px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); text-align: center; font-size: 12px; }
+.gp-sticky-board { position: sticky; top: 72px; z-index: 8; backdrop-filter: blur(14px); }
+.gp-board-svg { width: 100%; height: auto; display: block; }
+.gp-bars-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .gp-bars-grid { grid-template-columns: 1fr; } .gp-sticky-board { position: static; } }
+.gp-bar-card { background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 14px; transition: border-color .15s, box-shadow .15s; min-width: 0; }
+.gp-bar-card.active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.gp-bar-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+.gp-bar-head strong { font-size: 13px; color: var(--ink); }
+.gp-bar-jump { padding: 4px 10px; font-size: 11px; }
+.gp-tab { margin-top: 6px; padding: 10px 12px; font-size: 11px; line-height: 1.55; }
+.gp-beat-strip { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.gp-beat-btn { border-radius: 7px; padding: 4px 7px; font-size: 10px; font-family: ui-monospace, monospace; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); }
+.gp-beat-btn.is-bend { border-color: rgba(56,189,248,.5); color: var(--blue); }
+.gp-beat-btn.is-slide { border-color: var(--root-border); color: var(--root); }
+.gp-beat-btn.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
